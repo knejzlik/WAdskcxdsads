@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamický Kvíz</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div class="question-page" id="quiz-content">
+            <!-- Content will be generated dynamically -->
+        </div>
+        <div class="navigation" id="navigation">
+            <button class="nav-btn" id="prev-btn" onclick="previousQuestion()">Zpět</button>
+            <span id="question-counter"></span>
+            <button class="nav-btn" id="next-btn" onclick="nextQuestion()">Vpřed</button>
+        </div>
+        <button class="submit-btn" id="evaluate-btn" onclick="evaluateQuiz()">Vyhodnotit test</button>
+        <div id="result" class="result"></div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>

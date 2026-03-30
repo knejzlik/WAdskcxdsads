@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kvíz - Část 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <!-- Question 1 -->
+        <div class="question-page" id="page1">
+            <h2>Otázka 1: Jaké je hlavní město České republiky?</h2>
+            <div class="answers">
+                <label class="answer-option">
+                    <input type="radio" name="q1" value="a">
+                    <span>Brno</span>
+                </label>
+                <label class="answer-option">
+                    <input type="radio" name="q1" value="b">
+                    <span>Praha</span>
+                </label>
+                <label class="answer-option">
+                    <input type="radio" name="q1" value="c">
+                    <span>Ostrava</span>
+                </label>
+                <label class="answer-option">
+                    <input type="radio" name="q1" value="d">
+                    <span>Plzeň</span>
+                </label>
+            </div>
+            <button class="submit-btn" onclick="submitQuestion(1)">Odeslat</button>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question-page" id="page2">
+            <h2>Otázka 2: Kolik kontinentů je na Zemi?</h2>
+            <div class="answers">
+                <label class="answer-option">
+                    <input type="radio" name="q2" value="a">
+                    <span>5</span>
+                </label>
+                <label class="answer-option">
+                    <input type="radio" name="q2" value="b">
+                    <span>6</span>
+                </label>
+                <label class="answer-option">
+                    <input type="radio" name="q2" value="c">
+                    <span>7</span>
+                </label>
+                <label class="answer-option">
+                    <input type="radio" name="q2" value="d">
+                    <span>8</span>
+                </label>
+            </div>
+            <button class="submit-btn" onclick="submitQuestion(2)">Odeslat</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
